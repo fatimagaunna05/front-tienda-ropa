@@ -1,4 +1,4 @@
-```markdown
+
 # Proyecto: Manejo de Stock de Productos
 
 Este proyecto es una **aplicación web para gestionar productos**, creada con **Python (Flask) como backend** y **HTML/CSS/JS** como frontend. Permite agregar, editar y eliminar productos, mostrando la información en una tabla interactiva.
@@ -8,7 +8,6 @@ Este proyecto es una **aplicación web para gestionar productos**, creada con **
 ## Estructura de Carpetas
 
 ```
-
 proyecto-stock/
 ├── static/
 │   ├── css/
